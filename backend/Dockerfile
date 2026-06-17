@@ -1,5 +1,9 @@
 # Use an official lightweight Python image
+
+# use it for deployment on linux servers or to run locally on linux or mac
 # FROM arm64v8/python:3.13-alpine
+
+# to run locally on windows
 FROM python:3.13-alpine
 
 RUN apk add --no-cache gcc python3-dev libffi-dev musl-dev
