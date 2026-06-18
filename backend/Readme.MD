@@ -124,3 +124,13 @@ iRail's `/stations/` endpoint returns all ~600 Belgian stations in a single call
 
 ### Departure window
 The 15-minute window is applied against the scheduled departure time, not `scheduled + delay`. This matches what a real departure board shows — the board lists the scheduled time and shows delay separately, which is exactly what thisx
+
+---
+
+
+## Time spent
+
+~3 hours total:
+- 30 min reading iRail docs and understanding response shapes
+- 1.5 hours writing and testing the FastAPI app including fuzzy search
+- 1 hour Docker setup, debugging, and writing documentation

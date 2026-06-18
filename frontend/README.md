@@ -79,3 +79,10 @@ All colors are defined as CSS custom properties on `:root[data-theme]`. Switchin
 - `create-react-app` ships with known vulnerabilities in dev tooling. These do not affect the production build but a migration to Vite would be the next step for a production project.
 
 ---
+
+## Time spent
+
+~4 hours total:
+- 1.5 hour building the base UI and wiring up the API
+- 1.5 hour adding debounce, auto-refresh, skeleton, empty state, and canceled styling
+- 1 hour mobile layout, theme support, and Docker setup

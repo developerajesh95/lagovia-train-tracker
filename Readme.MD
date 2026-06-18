@@ -114,3 +114,16 @@ Applied against the scheduled time, not scheduled + delay. This is consistent wi
 - `create-react-app` has known dev-tooling vulnerabilities. A Vite migration would be the right move for production.
 
 ---
+
+## Time spent
+
+~9 hours total across one week:
+- 1 hour reading the brief and iRail docs
+- 3.5 hours building and testing the backend
+- 4.5 hours building the frontend and Docker setup and testing
+
+---
+
+## AI usage report
+
+See [AI_USAGE.md](./AI_USAGE.md).
